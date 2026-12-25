@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YKS Planner</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <meta name="theme-color" content="#2563eb">
+</head>
+<body>
+  <nav>
+    <strong>YKS Planner</strong>
+    <a class="main" href="#dashboard" data-page="dashboard">Dashboard</a>
+    <a class="main" href="#calendar" data-page="calendar">Takvim</a>
+    <a class="main" href="#topics" data-page="topics">Konular</a>
+    <a href="#tasks" data-page="tasks">Görevler</a>
+    <a href="#routines" data-page="routines">Rutinler</a>
+    <a class="main" href="#review" data-page="review">Tekrar Merkezi</a>
+    <a href="#trials" data-page="trials">Denemeler</a>
+    <a href="#resources" data-page="resources">Kaynaklar</a>
+    <a href="#cards" data-page="cards">Hap Bilgiler</a>
+    <a href="#weak" data-page="weak">Zayıf Konular</a>
+    <a href="#past" data-page="past">Çıkmış Sorular</a>
+    <a href="#settings" data-page="settings">Ayarlar</a>
+    <button class="mobile-only" data-act="menu">☰ Menü</button>
+  </nav>
+  <div class="content">
+    <header>
+      <button id="back" data-act="back" aria-label="Geri">‹ Geri</button>
+      <h1 id="title"></h1>
+      <input id="search" type="search" placeholder="Konu, görev, etkinlik ara" aria-label="Ara">
+      <button class="primary mobile-only" data-act="toggleAdd">+ Ekle</button>
+      <div class="adds">
+      <button class="primary" data-act="newTask">+ Görev</button>
+      <button data-act="newEvent">+ Etkinlik</button>
+      <button data-act="newCard">+ Kart</button>
+      <button data-act="newResource">+ Kaynak</button>
+      </div>
+    </header>
+    <main id="main"><p>Yükleniyor…</p></main>
+  </div>
+  <datalist id="suggest"></datalist>
+  <div id="pop" popover>
+    <button type="button" popovertarget="pop" popovertargetaction="hide" aria-label="Kapat">✕</button>
+    <h3></h3>
+    <p></p>
+  </div>
+  <aside id="panel" hidden></aside>
+  <dialog id="dialog"></dialog>
+  <div id="toast" role="status" hidden></div>
+  <script src="js/seed.js"></script>
+  <script src="js/logic.js"></script>
+  <script src="js/planner.js"></script>
+  <script src="js/review-engine.js"></script>
+  <script src="js/knowledge.js"></script>
+  <script src="js/summaries-math.js"></script>
+  <script src="js/summaries-fen.js"></script>
+  <script src="js/summaries-soz.js"></script>
+  <script src="js/summaries-fizik.js"></script>
+  <script src="js/summaries-tarih.js"></script>
+  <script src="js/figures.js"></script>
+  <script src="js/examples-math.js"></script>
+  <script src="js/examples-fizik.js"></script>
+  <script src="js/summaries.js"></script>
+  <script src="js/database.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/tasks.js"></script>
+  <script src="js/topics.js"></script>
+  <script src="js/calendar.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/routines.js"></script>
+  <script src="js/review.js"></script>
+  <script src="js/flashcards.js"></script>
+  <script src="js/exams.js"></script>
+  <script src="js/resources.js"></script>
+  <script src="js/weak.js"></script>
+  <script src="js/past.js"></script>
+  <script src="js/notifications.js"></script>
+  <script src="js/android.js"></script>
+  <script src="js/quick.js"></script>
+  <script src="js/settings.js"></script>
+</body>
+</html>
